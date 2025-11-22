@@ -26,7 +26,7 @@
   "author": "Mateusz Michałowski",
   "license": "MIT",
   "dependencies": {
-    "@actions/artifact": "2.3.2",
+    "@actions/artifact": "4.0.0",
     "@actions/core": "^1.10.1",
     "@actions/github": "^6.0.0",
     "@slack/web-api": "^7.0.1",
